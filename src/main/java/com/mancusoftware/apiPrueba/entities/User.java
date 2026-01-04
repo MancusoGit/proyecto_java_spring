@@ -27,4 +27,29 @@ public class User {
     private String nombreApellido;
     private Integer edad;
     private String email;
+
+    public String getNombreApellido() {
+        return this.nombreApellido;
+    }
+
+    public void setNombreApellido(String nombreApellido) {
+        this.nombreApellido = nombreApellido;
+    }
+
+    public Integer getEdad() {
+        return this.edad;
+    }
+
+    public void setEdad(Integer edad) {
+        this.edad = edad;
+    }
+
+    public String getEmail() {
+        return this.email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
 }
